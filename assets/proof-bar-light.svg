@@ -20,11 +20,11 @@
 
   <text x="316" y="34" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2">LANGUAGE MIX · LIVE</text>
   <rect x="316" y="52" width="560" height="14" rx="7" fill="#e8e2d8"/>
-  <g clip-path="url(#bar-clip-light)"><rect x="316.00" y="52" width="429.77" height="14" fill="#3178c6"/><rect x="745.77" y="52" width="39.07" height="14" fill="#3572a5"/><rect x="784.84" y="52" width="39.07" height="14" fill="#e5c04a"/><rect x="823.91" y="52" width="32.56" height="14" fill="#e34c26"/><rect x="856.47" y="52" width="19.53" height="14" fill="#663399"/></g>
+  <g clip-path="url(#bar-clip-light)"><rect x="316.00" y="52" width="429.77" height="14" fill="#3178c6"/><rect x="745.77" y="52" width="45.58" height="14" fill="#e5c04a"/><rect x="791.35" y="52" width="39.07" height="14" fill="#3572a5"/><rect x="830.42" y="52" width="26.05" height="14" fill="#e34c26"/><rect x="856.47" y="52" width="19.53" height="14" fill="#663399"/></g>
   <circle cx="321" cy="94" r="4.5" fill="#3178c6"/><text x="331" y="98" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">TypeScript 77%</text>
-  <circle cx="433" cy="94" r="4.5" fill="#3572a5"/><text x="443" y="98" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Python 7%</text>
-  <circle cx="545" cy="94" r="4.5" fill="#e5c04a"/><text x="555" y="98" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">JavaScript 7%</text>
-  <circle cx="657" cy="94" r="4.5" fill="#e34c26"/><text x="667" y="98" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">HTML 6%</text>
+  <circle cx="433" cy="94" r="4.5" fill="#e5c04a"/><text x="443" y="98" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">JavaScript 8%</text>
+  <circle cx="545" cy="94" r="4.5" fill="#3572a5"/><text x="555" y="98" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Python 7%</text>
+  <circle cx="657" cy="94" r="4.5" fill="#e34c26"/><text x="667" y="98" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">HTML 5%</text>
   <circle cx="769" cy="94" r="4.5" fill="#663399"/><text x="779" y="98" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">CSS 3%</text>
 
   <rect x="936" y="24" width="166" height="24" rx="12" fill="#ecfdf5" stroke="#bbf7d0" stroke-width="1"/>
