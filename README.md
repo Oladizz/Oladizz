@@ -1,133 +1,97 @@
 <div align="center">
-  <h1>👋 Hi, I'm Oladizz</h1>
-  <p><strong>Full-Stack Blockchain Developer</strong> | Web3 Products on Base</p>
-  
-  [![GitHub followers](https://img.shields.io/github/followers/Oladizz?style=social)](https://github.com/Oladizz)
-  [![X Follow](https://img.shields.io/twitter/follow/Oladizz01?style=social)](https://x.com/Oladizz01)
-  
+  <a href="https://oladiz.space">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+      <img alt="OLADIZZ — Web3 & Full-Stack Product Engineer" src="./assets/hero-dark.svg" width="100%" />
+    </picture>
+  </a>
+
+  <br /><br />
+
+  <a href="https://oladiz.space"><img src="https://img.shields.io/badge/Portfolio-oladiz.space-0284c7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio — oladiz.space" /></a>
+  <a href="https://x.com/Oladizz01"><img src="https://img.shields.io/badge/X-@Oladizz01-0f172a?style=for-the-badge&logo=x&logoColor=white" alt="X @Oladizz01" /></a>
+  <a href="https://www.linkedin.com/in/oladizz"><img src="https://img.shields.io/badge/LinkedIn-Oladizz-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" /></a>
+  <a href="mailto:Oladizz.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Oladizz.dev@gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Email Oladizz" /></a>
 </div>
 
----
+<br />
 
-![Metrics](github-metrics.svg)
+### Selected Work
 
----
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kivbase.oladiz.space">
+        <img src="https://oladiz.space/projects/kivbase/1-landing.webp" alt="Kivbase — Virtual Office &amp; SaaS Workspace" width="100%" />
+      </a>
+      <br />
+      <strong>Kivbase</strong> · Workspace &amp; SaaS<br />
+      <sub>Virtual office, sprints &amp; L1–L4 access hub</sub><br />
+      <a href="https://kivbase.oladiz.space">Live ↗</a> · <a href="https://oladiz.space/project/1">Case Study ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://usecirlo.xyz">
+        <img src="https://oladiz.space/projects/cirlo/1-landing.webp" alt="CIRLO — P2P Fintech &amp; DeFi Platform" width="100%" />
+      </a>
+      <br />
+      <strong>CIRLO</strong> · P2P Fintech &amp; DeFi<br />
+      <sub>NGN-to-USDT liquidity, yield vaults &amp; smart escrow</sub><br />
+      <a href="https://usecirlo.xyz">Live ↗</a> · <a href="https://oladiz.space/project/3">Case Study ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://booklendrs.vercel.app">
+        <img src="https://oladiz.space/projects/booklendr/1-landing.webp" alt="BookLendr — Web3 Publishing on Base" width="100%" />
+      </a>
+      <br />
+      <strong>BookLendr</strong> · Web3 on Base<br />
+      <sub>Digital book ownership &amp; ERC-4907 lending protocol</sub><br />
+      <a href="https://booklendrs.vercel.app">Live ↗</a> · <a href="https://oladiz.space/project/2">Case Study ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://tymio.oladizz.xyz">
+        <img src="https://oladiz.space/projects/tymio/1-landing.webp" alt="Tymio — AI Team Scheduling &amp; Meeting Intelligence" width="100%" />
+      </a>
+      <br />
+      <strong>Tymio</strong> · AI Productivity<br />
+      <sub>AI scheduling, focus blocks &amp; Live Scribe notes</sub><br />
+      <a href="https://tymio.oladizz.xyz">Live ↗</a> · <a href="https://oladiz.space/project/5">Case Study ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://oladiz.space/project/4">
+        <img src="https://oladiz.space/projects/qryntal/1-landing.webp" alt="Qryntal — Non-Custodial Web3 Hub" width="100%" />
+      </a>
+      <br />
+      <strong>Qryntal</strong> · Web3 Ecosystem<br />
+      <sub>Airdrop radar, bounty quests &amp; freelance escrow</sub><br />
+      <a href="https://oladiz.space/project/4">Case Study ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://oladiz.space/projects">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-cta-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/portfolio-cta-light.svg" />
+          <img src="./assets/portfolio-cta-dark.svg" alt="Full Portfolio — All Case Studies &amp; Client Inquiries at oladiz.space" width="100%" />
+        </picture>
+      </a>
+      <br />
+      <strong>More Work &amp; Inquiries</strong> · oladiz.space<br />
+      <sub>Full case studies, stack &amp; client booking</sub><br />
+      <a href="https://oladiz.space">Explore ↗</a>
+    </td>
+  </tr>
+</table>
 
-## 📊 Interactive Metrics Dashboards
+<br />
 
-View real-time statistics of my GitHub account:
-
-| Dashboard | Description |
-|-----------|-------------|
-| [**Account Metrics (GitHub Actions)**](account-metrics-github-actions.html) | **Recommended** - Full account overview with live metrics, fetched automatically every 6 hours. No input required. |
-| [**Single Repository Metrics**](metrics.html) | Detailed metrics for this repository specifically. |
-| [**Interactive Dashboard (PAT Input)**](account-metrics.html) | Real-time metrics by entering a GitHub PAT token in your browser. |
-
----
-
-## 💻 Tech Stack
-
-### **Blockchain**
-<div>
-  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity" alt="Solidity">
-  <img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum" alt="Ethereum">
-  <img src="https://img.shields.io/badge/Base-0052FF?style=for-the-badge&logo=base" alt="Base">
-</div>
-
-### **Frontend**
-<div>
-  <img src="https://img.shields.io/badge/HTML5-E34C26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
-  <img src="https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3dotjs" alt="Web3.js">
-</div>
-
-### **Backend & Tooling**
-<div>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub">
-</div>
-
----
-
-## 🚀 What I Build
-
-I actively build and ship:
-
-| Category | Focus |
-|----------|-------|
-| **DeFi** | Smart contract platforms, yield optimization |
-| **NFTs** | Staking systems, collection management |
-| **Web3 Dashboards** | Analytics & monitoring tools |
-| **Automation** | Blockchain workflows & scripts |
-| **dApps** | End-to-end (frontend + backend + contracts) |
-
----
-
-## 🎯 Current Focus
-
-- ✅ Building multiple Web3 platforms (production-ready)
-- ✅ Consistent shipping on GitHub
-- 📊 **Real-time GitHub metrics dashboard** with auto-refresh
-- 🎯 Long-term focus on **Base ecosystem**
-- 📐 Maintainable and scalable architectures
-- 🔗 Open-source Web3 tooling
-
----
-
-## 🔧 Metrics System Architecture
-
-The metrics dashboard is powered by:
-
-```
-GitHub Actions (every 6 hours)
-    ↓
-Node.js Script (generates metrics)
-    ↓
-data/metrics.json (stored in repo)
-    ↓
-HTML Dashboard (reads JSON, displays beautifully)
-```
-
-### Files:
-- **`.github/workflows/generate-metrics.yml`** - Automated workflow that runs every 6 hours
-- **`scripts/generate-metrics.js`** - Node.js script that fetches GitHub API data
-- **`data/metrics.json`** - Generated metrics file (auto-committed)
-- **`account-metrics-github-actions.html`** - Dashboard that displays the metrics
-
-### Security:
-✅ PAT stored securely in GitHub Secrets  
-✅ Never exposed in code  
-✅ Automatically rotated on demand  
-
----
-
-## 💡 Philosophy
-
-```
-Build > Talk
-Ship > Perfection
-Clarity > Complexity
-Utility > Hype
-Action > Discussion
-```
-
----
-
-## 🔗 Connect & Explore
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Oladizz)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x)](https://x.com/Oladizz01)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/Oladizz)
-
-</div>
-
----
-
-<div align="center">
-  <sub>Building the future of Web3, one transaction at a time.</sub>
-</div>
+<a href="https://oladiz.space">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/proof-bar-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/proof-bar-light.svg" />
+    <img alt="Live Build Proof Bar — Repositories Shipped &amp; Language Mix" src="./assets/proof-bar-dark.svg" width="100%" />
+  </picture>
+</a>

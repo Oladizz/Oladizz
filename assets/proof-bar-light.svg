@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 132" width="1200" height="132" role="img" aria-label="Live build proof bar: 99 repositories shipped">
+  <defs>
+    <linearGradient id="top-edge-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="bar-clip-light">
+      <rect x="316" y="52" width="560" height="14" rx="7"/>
+    </clipPath>
+  </defs>
+  <rect x="1" y="1" width="1198" height="130" rx="16" fill="#fcfaf6" stroke="#e2ddd3" stroke-width="1"/>
+  <line x1="24" y1="1.5" x2="1176" y2="1.5" stroke="url(#top-edge-light)" stroke-width="1.5"/>
+  <line x1="284" y1="24" x2="284" y2="108" stroke="#e2ddd3" stroke-width="1"/>
+  <line x1="904" y1="24" x2="904" y2="108" stroke="#e2ddd3" stroke-width="1"/>
+
+  <text x="36" y="34" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2">REPOS SHIPPED</text>
+  <text x="36" y="82" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="800">99</text>
+  <text x="36" y="108" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">32 public · 67 private</text>
+
+  <text x="316" y="34" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2">LANGUAGE MIX · LIVE</text>
+  <rect x="316" y="52" width="560" height="14" rx="7" fill="#e8e2d8"/>
+  <g clip-path="url(#bar-clip-light)"><rect x="316.00" y="52" width="429.77" height="14" fill="#3178c6"/><rect x="745.77" y="52" width="39.07" height="14" fill="#3572a5"/><rect x="784.84" y="52" width="39.07" height="14" fill="#e5c04a"/><rect x="823.91" y="52" width="32.56" height="14" fill="#e34c26"/><rect x="856.47" y="52" width="19.53" height="14" fill="#663399"/></g>
+  <circle cx="321" cy="94" r="4.5" fill="#3178c6"/><text x="331" y="98" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">TypeScript 77%</text>
+  <circle cx="433" cy="94" r="4.5" fill="#3572a5"/><text x="443" y="98" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Python 7%</text>
+  <circle cx="545" cy="94" r="4.5" fill="#e5c04a"/><text x="555" y="98" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">JavaScript 7%</text>
+  <circle cx="657" cy="94" r="4.5" fill="#e34c26"/><text x="667" y="98" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">HTML 6%</text>
+  <circle cx="769" cy="94" r="4.5" fill="#663399"/><text x="779" y="98" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">CSS 3%</text>
+
+  <rect x="936" y="24" width="166" height="24" rx="12" fill="#ecfdf5" stroke="#bbf7d0" stroke-width="1"/>
+  <circle cx="951" cy="36" r="4" fill="#16a34a"/>
+  <text x="962" y="40" fill="#16a34a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6">LIVE · AUTO-SYNCED</text>
+  <text x="936" y="78" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">React · TS · Solidity · Base</text>
+  <text x="936" y="104" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Synced Jan 2, 2027</text>
+</svg>

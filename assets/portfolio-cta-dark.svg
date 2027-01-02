@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 375" width="600" height="375" role="img" aria-label="Full Portfolio — All Case Studies &amp; Client Inquiries at oladiz.space">
+  <defs>
+    <clipPath id="cta-clip-dark">
+      <rect x="1" y="1" width="598" height="373" rx="16"/>
+    </clipPath>
+    <radialGradient id="cta-glow-dark" cx="88%" cy="18%" r="58%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#0284c7" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0c1322" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cta-btn-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <pattern id="cta-dots-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" opacity="0.1"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#cta-clip-dark)">
+    <rect x="0" y="0" width="600" height="375" fill="#0c1322"/>
+    <rect x="0" y="0" width="600" height="375" fill="url(#cta-dots-dark)"/>
+    <rect x="0" y="0" width="600" height="375" fill="url(#cta-glow-dark)"/>
+
+    <!-- Clipped concentric orbital rings in top-right -->
+    <g transform="translate(520, 80)">
+      <circle cx="0" cy="0" r="145" fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.16"/>
+      <circle cx="0" cy="0" r="105" fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.25" stroke-dasharray="5 5"/>
+      <circle cx="0" cy="0" r="65" fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.22"/>
+      <circle cx="-74" cy="74" r="4" fill="#38bdf8" opacity="0.85"/>
+    </g>
+
+    <text x="48" y="82" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.4">FULL PORTFOLIO</text>
+
+    <text x="48" y="136" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.8">All Case Studies</text>
+    <text x="48" y="180" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-0.8">&amp; Client Inquiries</text>
+
+    <!-- 4 capability pills -->
+    <rect x="48" y="210" width="72" height="28" rx="8" fill="#060911" stroke="#1e293b" stroke-width="1"/>
+    <text x="84" y="228" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">SaaS</text>
+
+    <rect x="130" y="210" width="72" height="28" rx="8" fill="#060911" stroke="#1e293b" stroke-width="1"/>
+    <text x="166" y="228" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">DeFi</text>
+
+    <rect x="212" y="210" width="94" height="28" rx="8" fill="#060911" stroke="#1e293b" stroke-width="1"/>
+    <text x="259" y="228" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">Base L2</text>
+
+    <rect x="316" y="210" width="92" height="28" rx="8" fill="#060911" stroke="#1e293b" stroke-width="1"/>
+    <text x="362" y="228" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">AI Apps</text>
+
+    <!-- Primary CTA pill -->
+    <rect x="48" y="276" width="238" height="46" rx="11" fill="url(#cta-btn-dark)"/>
+    <text x="167" y="304" text-anchor="middle" fill="#060911" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Visit oladiz.space  ↗</text>
+  </g>
+
+  <rect x="1" y="1" width="598" height="373" rx="16" fill="none" stroke="#1e293b" stroke-width="1"/>
+</svg>

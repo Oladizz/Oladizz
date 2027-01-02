@@ -1,11 +1,18 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const os = require('node:os');
+const path = require('node:path');
 
 const {
   validateUsername,
   fetchPaginatedRepos,
   fetchAccountData,
   buildMetrics,
+  escapeXml,
+  formatUtcDate,
+  renderProofBarSvg,
+  generateMetrics,
 } = require('./generate-metrics');
 
 function makeUser(overrides = {}) {
@@ -418,4 +425,135 @@ test('buildMetrics preserves exact schema expected by account-metrics-github-act
     'updated_at',
     'created_at',
   ]);
+});
+
+test('escapeXml escapes &, <, >, double and single quotes', () => {
+  assert.equal(escapeXml('A & B <tag> "hi" \'yo\''), 'A &amp; B &lt;tag&gt; &quot;hi&quot; &apos;yo&apos;');
+  assert.equal(escapeXml('C#'), 'C#');
+  assert.equal(escapeXml(null), '');
+});
+
+test('formatUtcDate formats ISO timestamps in UTC and falls back on invalid dates', () => {
+  assert.equal(formatUtcDate('2027-01-02T06:36:51.404Z'), 'Jan 2, 2027');
+  assert.equal(formatUtcDate('not-a-date'), 'Today');
+  assert.equal(formatUtcDate(''), 'Today');
+});
+
+test('renderProofBarSvg renders dark and light SVGs with counts, languages, escaping, and no private names', () => {
+  const metrics = {
+    generated_at: '2027-01-02T06:36:51.404Z',
+    statistics: {
+      total_repositories: 99,
+      public_repositories: 32,
+      private_repositories: 67,
+    },
+    languages: {
+      TypeScript: 60,
+      'A & B <x>': 15,
+      'C#': 10,
+      Python: 8,
+      JavaScript: 6,
+      HTML: 4,
+    },
+    top_repositories: [{ name: 'PublicOnly' }],
+  };
+
+  for (const theme of ['dark', 'light']) {
+    const svg = renderProofBarSvg(metrics, theme);
+    assert.match(svg, /^<svg\b[^>]*viewBox="0 0 1200 132"/);
+    assert.match(svg, /<\/svg>\s*$/);
+    assert.equal(svg.includes('NaN'), false);
+    assert.equal(svg.includes('undefined'), false);
+    assert.equal(svg.includes('99'), true);
+    assert.equal(svg.includes('32 public · 67 private'), true);
+    assert.equal(svg.includes('A &amp; B &lt;x'), true);
+    assert.equal(svg.includes('C#'), true);
+    assert.equal(svg.includes('TypeScript'), true);
+    assert.equal(svg.includes('Synced Jan 2, 2027'), true);
+    assert.equal(svg.includes('PublicOnly'), false);
+    assert.equal(svg.includes(`bar-clip-${theme}`), true);
+  }
+
+  assert.equal(renderProofBarSvg(metrics, 'dark').includes('#0c1322'), true);
+  assert.equal(renderProofBarSvg(metrics, 'light').includes('#fcfaf6'), true);
+});
+
+test('renderProofBarSvg hides private count in public-only mode', () => {
+  const metrics = {
+    generated_at: '2027-01-02T06:36:51.404Z',
+    statistics: {
+      total_repositories: 32,
+      public_repositories: 32,
+      private_repositories: 0,
+    },
+    languages: { TypeScript: 20, JavaScript: 12 },
+    top_repositories: [],
+  };
+
+  const svg = renderProofBarSvg(metrics, 'dark');
+  assert.equal(svg.includes('32 public repos'), true);
+  assert.equal(svg.includes('0 private'), false);
+});
+
+test('renderProofBarSvg handles empty languages without NaN', () => {
+  const metrics = {
+    generated_at: '2027-01-02T06:36:51.404Z',
+    statistics: {
+      total_repositories: 0,
+      public_repositories: 0,
+      private_repositories: 0,
+    },
+    languages: {},
+    top_repositories: [],
+  };
+
+  const svg = renderProofBarSvg(metrics, 'dark');
+  assert.equal(svg.includes('NaN'), false);
+  assert.equal(svg.includes('undefined'), false);
+  assert.equal(svg.includes('No languages detected'), true);
+  assert.equal(svg.includes('0 public repos'), true);
+});
+
+test('generateMetrics writes metrics.json, proof-bar-dark.svg, and proof-bar-light.svg', async () => {
+  const tmpRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'oladizz-metrics-'));
+  const outputDir = path.join(tmpRoot, 'data');
+  const assetsDir = path.join(tmpRoot, 'assets');
+  const logger = createLogger();
+
+  try {
+    const requestFn = async (url) => {
+      if (url === 'https://api.github.com/users/Oladizz') {
+        return makeUser({ public_repos: 1 });
+      }
+      if (url === 'https://api.github.com/users/Oladizz/repos?per_page=100&type=owner&sort=updated&direction=desc&page=1') {
+        return [makeRepo('pub-one', { language: 'TypeScript' })];
+      }
+      throw new Error(`Unexpected URL: ${url}`);
+    };
+
+    await generateMetrics({
+      pat: '',
+      githubToken: 'builtin-token',
+      username: 'Oladizz',
+      requestFn,
+      logger,
+      outputDir,
+      assetsDir,
+    });
+
+    const jsonPath = path.join(outputDir, 'metrics.json');
+    const darkPath = path.join(assetsDir, 'proof-bar-dark.svg');
+    const lightPath = path.join(assetsDir, 'proof-bar-light.svg');
+
+    assert.equal(fs.existsSync(jsonPath), true);
+    assert.equal(fs.existsSync(darkPath), true);
+    assert.equal(fs.existsSync(lightPath), true);
+
+    const parsed = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+    assert.equal(parsed.statistics.total_repositories, 1);
+    assert.equal(fs.readFileSync(darkPath, 'utf8').includes('#0c1322'), true);
+    assert.equal(fs.readFileSync(lightPath, 'utf8').includes('#fcfaf6'), true);
+  } finally {
+    fs.rmSync(tmpRoot, { recursive: true, force: true });
+  }
 });

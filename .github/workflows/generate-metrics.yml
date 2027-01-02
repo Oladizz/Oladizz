@@ -42,7 +42,7 @@ jobs:
       run: |
         git config --local user.email "action@github.com"
         git config --local user.name "GitHub Action"
-        git add data/metrics.json
+        git add data/metrics.json assets/proof-bar-dark.svg assets/proof-bar-light.svg
         if ! git diff --staged --quiet; then
           git commit -m "🔄 Update metrics - $(date -u +'%Y-%m-%d %H:%M UTC')"
           git pull --rebase origin main
