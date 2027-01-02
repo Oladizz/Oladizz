@@ -88,10 +88,18 @@
 
 <br />
 
-<a href="https://oladiz.space">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/proof-bar-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/proof-bar-light.svg" />
-    <img alt="Live Build Proof Bar — Repositories Shipped &amp; Language Mix" src="./assets/proof-bar-dark.svg" width="100%" />
-  </picture>
-</a>
+### Live Activity & Build Proof
+
+<div align="center">
+  <a href="https://oladiz.space">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/proof-bar-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/proof-bar-light.svg" />
+      <img alt="Live Build Proof Bar — Repositories Shipped &amp; Language Mix" src="./assets/proof-bar-dark.svg" width="100%" />
+    </picture>
+  </a>
+
+  <br /><br />
+
+  <img src="./assets/github-metrics.svg" alt="Oladizz GitHub Activity, Languages &amp; 3D Contributions Calendar" />
+</div>
