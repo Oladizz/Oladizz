@@ -1,59 +1,46 @@
 {
-  "generated_at": "2026-09-29T12:02:23.964Z",
+  "generated_at": "2027-01-02T06:31:04.499Z",
   "user": {
     "login": "Oladizz",
-    "name": "Oladizz",
+    "name": "Rabiu Abdullateef ",
     "avatar_url": "https://avatars.githubusercontent.com/u/183990549?v=4",
     "bio": "Full stack blockchain developer ",
     "location": "Nigeria",
-    "public_repos": 29,
-    "followers": 7,
+    "public_repos": 32,
+    "followers": 6,
     "following": 3,
     "profile_url": "https://github.com/Oladizz"
   },
   "statistics": {
-    "total_repositories": 90,
-    "public_repositories": 29,
-    "private_repositories": 61,
-    "total_stars": 4,
-    "total_forks": 2,
-    "total_watchers": 4,
-    "total_issues": 7,
-    "total_languages": 7
+    "total_repositories": 32,
+    "public_repositories": 32,
+    "private_repositories": 0,
+    "total_stars": 3,
+    "total_forks": 0,
+    "total_watchers": 3,
+    "total_issues": 3,
+    "total_languages": 6
   },
   "languages": {
-    "TypeScript": 60,
-    "Python": 7,
-    "JavaScript": 6,
-    "HTML": 4,
-    "CSS": 3,
-    "Makefile": 1,
-    "C#": 1
+    "TypeScript": 10,
+    "Python": 5,
+    "JavaScript": 5,
+    "HTML": 3,
+    "C#": 2,
+    "CSS": 1
   },
   "top_repositories": [
     {
-      "name": "DBS-CBT-AI",
-      "description": "DBS ",
-      "url": "https://github.com/Oladizz/DBS-CBT-AI",
-      "stars": 1,
-      "forks": 0,
-      "watchers": 1,
-      "language": "TypeScript",
-      "topics": [],
-      "updated_at": "2026-01-14T08:42:05Z",
-      "created_at": "2025-08-27T01:34:48Z"
-    },
-    {
-      "name": "FinFlow-AI-",
+      "name": "IslandOS",
       "description": "No description",
-      "url": "https://github.com/Oladizz/FinFlow-AI-",
+      "url": "https://github.com/Oladizz/IslandOS",
       "stars": 1,
       "forks": 0,
       "watchers": 1,
-      "language": "TypeScript",
+      "language": "C#",
       "topics": [],
-      "updated_at": "2025-10-16T18:20:13Z",
-      "created_at": "2025-08-20T04:10:31Z"
+      "updated_at": "2027-01-01T22:19:49Z",
+      "created_at": "2026-08-29T12:28:03Z"
     },
     {
       "name": "Atlas-MD",
@@ -91,44 +78,32 @@
         "config",
         "github-config"
       ],
-      "updated_at": "2026-09-29T03:58:43Z",
+      "updated_at": "2026-11-12T05:34:40Z",
       "created_at": "2024-10-11T17:41:42Z"
     },
     {
-      "name": "Oladizz-store",
-      "description": "dropshipping store",
-      "url": "https://github.com/Oladizz/Oladizz-store",
+      "name": "new-york-stmul.",
+      "description": "a game like stimulation of new york",
+      "url": "https://github.com/Oladizz/new-york-stmul.",
       "stars": 0,
       "forks": 0,
       "watchers": 0,
-      "language": "TypeScript",
+      "language": null,
       "topics": [],
-      "updated_at": "2026-09-29T00:13:43Z",
-      "created_at": "2026-05-04T22:18:02Z"
+      "updated_at": "2026-10-26T00:06:53Z",
+      "created_at": "2026-10-26T00:06:53Z"
     },
     {
-      "name": "Qryntal-",
-      "description": "A all  in  one web 3 hub",
-      "url": "https://github.com/Oladizz/Qryntal-",
+      "name": "picshare",
+      "description": "PicShare - Mobile-First Picture Posting, Organizing & Permanent Sharing Platform",
+      "url": "https://github.com/Oladizz/picshare",
       "stars": 0,
       "forks": 0,
       "watchers": 0,
-      "language": "TypeScript",
+      "language": "HTML",
       "topics": [],
-      "updated_at": "2026-09-20T12:38:11Z",
-      "created_at": "2025-11-21T01:50:16Z"
-    },
-    {
-      "name": "cirlo-landing-page-",
-      "description": "landing page for cirlo",
-      "url": "https://github.com/Oladizz/cirlo-landing-page-",
-      "stars": 0,
-      "forks": 0,
-      "watchers": 0,
-      "language": "TypeScript",
-      "topics": [],
-      "updated_at": "2026-09-19T22:29:14Z",
-      "created_at": "2026-08-20T23:44:38Z"
+      "updated_at": "2026-10-09T11:37:42Z",
+      "created_at": "2026-10-09T11:32:20Z"
     },
     {
       "name": "ux-standards",
@@ -143,16 +118,40 @@
       "created_at": "2026-09-19T11:01:13Z"
     },
     {
-      "name": "Mailspark",
-      "description": "For sending mass emails",
-      "url": "https://github.com/Oladizz/Mailspark",
+      "name": "litetrack",
+      "description": "No description",
+      "url": "https://github.com/Oladizz/litetrack",
       "stars": 0,
       "forks": 0,
       "watchers": 0,
       "language": "TypeScript",
       "topics": [],
-      "updated_at": "2026-09-08T20:44:21Z",
-      "created_at": "2025-10-28T16:25:08Z"
+      "updated_at": "2026-09-08T02:30:17Z",
+      "created_at": "2026-07-16T21:47:02Z"
+    },
+    {
+      "name": "Pynor",
+      "description": "A pinging service ",
+      "url": "https://github.com/Oladizz/Pynor",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "language": "TypeScript",
+      "topics": [],
+      "updated_at": "2026-09-08T01:27:01Z",
+      "created_at": "2025-10-30T17:17:53Z"
+    },
+    {
+      "name": "oladizz-research",
+      "description": "Truth-Filtering Research Pipeline v2 — AI-powered web research that scores facts for reliability",
+      "url": "https://github.com/Oladizz/oladizz-research",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "language": "Python",
+      "topics": [],
+      "updated_at": "2026-09-07T23:07:33Z",
+      "created_at": "2026-09-04T03:33:00Z"
     }
   ]
 }
