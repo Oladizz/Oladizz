@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: generate-account-metrics
+  cancel-in-progress: false
+
 jobs:
   generate-metrics:
     runs-on: ubuntu-latest
@@ -20,6 +24,7 @@ jobs:
       uses: actions/checkout@v4
       with:
         token: ${{ secrets.GITHUB_TOKEN }}
+        fetch-depth: 5
     
     - name: Set up Node.js
       uses: actions/setup-node@v4
@@ -29,14 +34,19 @@ jobs:
     - name: Generate metrics
       run: node scripts/generate-metrics.js
       env:
-        GITHUB_PAT: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+        GITHUB_PAT: ${{ secrets.GH_PAT }}
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        GITHUB_USERNAME: ${{ github.repository_owner }}
     
     - name: Commit metrics
       run: |
         git config --local user.email "action@github.com"
         git config --local user.name "GitHub Action"
         git add data/metrics.json
-        git diff --quiet && git diff --staged --quiet || git commit -m "🔄 Update metrics - $(date)"
-        git push
-      continue-on-error: true
+        if ! git diff --staged --quiet; then
+          git commit -m "🔄 Update metrics - $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git pull --rebase origin main
+          git push
+        else
+          echo "No metric changes to commit."
+        fi
